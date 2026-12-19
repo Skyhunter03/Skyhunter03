@@ -4,6 +4,8 @@ import json
 import os
 import urllib.request
 
+from stats import streaks
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 PATH = os.environ.get("HUD_DATA", os.path.join(HERE, "data.json"))
 USER = "Skyhunter03"
@@ -45,23 +47,9 @@ try:
     days = [(day["date"], day["contributionCount"]) for w in cal["weeks"] for day in w["contributionDays"]]
     today = (datetime.datetime.utcnow() + datetime.timedelta(hours=5, minutes=30)).date().isoformat()
     days = [x for x in days if x[0] <= today]
-    # current streak (today may still be empty)
-    streak = 0
-    seq = days[::-1]
-    if seq and seq[0][1] == 0:
-        seq = seq[1:]
-    for _, c in seq:
-        if c > 0:
-            streak += 1
-        else:
-            break
-    longest = run = 0
-    for _, c in days:
-        run = run + 1 if c > 0 else 0
-        longest = max(longest, run)
-    active = [x for x in days if x[1] > 0]
+    streak, longest, active_n, last_active = streaks(days, today)
     d.update(weeks=weeks, first_date=cal["weeks"][0]["contributionDays"][0]["date"], year_total=cal["totalContributions"], streak=streak, longest=longest,
-             active_days=len(active), last_active=active[-1][0] if active else "",
+             active_days=active_n, last_active=last_active,
              best_day=max((c for _, c in days), default=0))
     print("github ok", cal["totalContributions"], "streak", streak)
 except Exception as e:
