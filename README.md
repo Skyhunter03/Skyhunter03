@@ -2,10 +2,10 @@
 
 <a href="https://upmanyu-portfolio.vercel.app"><img src="./assets/hud-header.svg" width="100%" alt="Fighter-jet heads-up display locking onto the name Upmanyu Tripathi. Software engineer, full-stack, AppSec and GRC. Kanpur, India. Class of 2027. 500+ DSA problems solved. Open to SDE and security roles."/></a>
 
-<a href="https://upmanyu-portfolio.vercel.app"><img src="./assets/hb-portfolio.svg" height="44" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/upmanyu-tripathi-dev/"><img src="./assets/hb-linkedin.svg" height="44" alt="LinkedIn"/></a>
-<a href="https://leetcode.com/u/Sky_Hunter/"><img src="./assets/hb-leetcode.svg" height="44" alt="LeetCode"/></a>
-<a href="mailto:tripathiupmanyu.dev@gmail.com"><img src="./assets/hb-email.svg" height="44" alt="Email"/></a>
+<a href="https://upmanyu-portfolio.vercel.app"><img src="./assets/hb-portfolio.svg" height="34" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/upmanyu-tripathi-dev/"><img src="./assets/hb-linkedin.svg" height="34" alt="LinkedIn"/></a>
+<a href="https://leetcode.com/u/Sky_Hunter/"><img src="./assets/hb-leetcode.svg" height="34" alt="LeetCode"/></a>
+<a href="mailto:tripathiupmanyu.dev@gmail.com"><img src="./assets/hb-email.svg" height="34" alt="Email"/></a>
 
 </div>
 
@@ -19,10 +19,10 @@ Software engineer who builds products end to end, from system design and APIs to
 
 <div align="center">
 
-<a href="https://fun-fibe.vercel.app"><img src="./assets/hb-funfibe.svg" height="44" alt="Open FunFibe"/></a>
-<a href="https://sentrix-grc.vercel.app"><img src="./assets/hb-sentrix.svg" height="44" alt="Open Sentrix"/></a>
-<a href="https://investin-theta.vercel.app"><img src="./assets/hb-investin.svg" height="44" alt="Open Investin"/></a>
-<img src="./assets/hb-flowdesk.svg" height="44" alt="FlowDesk, private beta"/>
+<a href="https://fun-fibe.vercel.app"><img src="./assets/hb-funfibe.svg" height="34" alt="Open FunFibe"/></a>
+<a href="https://sentrix-grc.vercel.app"><img src="./assets/hb-sentrix.svg" height="34" alt="Open Sentrix"/></a>
+<a href="https://investin-theta.vercel.app"><img src="./assets/hb-investin.svg" height="34" alt="Open Investin"/></a>
+<img src="./assets/hb-flowdesk.svg" height="34" alt="FlowDesk, private beta"/>
 
 </div>
 
