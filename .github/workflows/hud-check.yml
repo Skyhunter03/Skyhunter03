@@ -1,0 +1,25 @@
+name: hud check
+
+on:
+  pull_request:
+    paths: [".github/hud/**", ".github/workflows/**"]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "fonttools>=4.50,<5"
+      - name: Build every panel from sample data
+        run: |
+          export HUD_DATA=.github/hud/sample-data.json HUD_OUT="$RUNNER_TEMP/out"
+          python .github/hud/build_all.py
+          test "$(ls "$HUD_OUT"/*.svg | wc -l)" -ge 20
+          for f in "$HUD_OUT"/*.svg; do python -c "import sys,xml.dom.minidom as m; m.parse(sys.argv[1])" "$f"; done
