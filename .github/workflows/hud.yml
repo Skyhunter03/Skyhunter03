@@ -1,0 +1,55 @@
+name: hud telemetry
+
+on:
+  schedule:
+    - cron: "17 */4 * * *"
+  push:
+    branches: [main]
+    paths: [".github/hud/**", ".github/workflows/hud.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hud
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install "fonttools>=4.50,<5"
+
+      - name: Keep last good data
+        run: |
+          git fetch --depth=1 origin hud-output && git show origin/hud-output:data.json > .github/hud/data.json || true
+
+      - name: Fetch telemetry
+        run: python .github/hud/fetch.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build panels
+        run: |
+          export HUD_OUT="$RUNNER_TEMP/out"
+          python .github/hud/build_all.py
+          cp .github/hud/data.json "$HUD_OUT/"
+
+      - name: Publish to hud-output
+        run: |
+          cd "$RUNNER_TEMP/out"
+          git init -q -b hud-output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "hud: telemetry $(date -u +%FT%TZ)"
+          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" hud-output
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
