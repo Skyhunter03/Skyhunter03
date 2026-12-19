@@ -24,6 +24,12 @@ def font(name):
     return _cache[path]
 
 
+def _num(v):
+    """Two decimals is far below a pixel; drops float noise like 60.650999999999996."""
+    s = f"{v:.2f}".rstrip("0").rstrip(".")
+    return "0" if s in ("", "-0") else s
+
+
 def text_path(s, fontname, size, x=0.0, y=0.0, tracking=0.0):
     """Return (d, advance_width). y is the baseline."""
     f = font(fontname)
@@ -31,7 +37,7 @@ def text_path(s, fontname, size, x=0.0, y=0.0, tracking=0.0):
     cmap = f.getBestCmap()
     upem = f["head"].unitsPerEm
     scale = size / upem
-    pen = SVGPathPen(gs)
+    pen = SVGPathPen(gs, ntos=_num)
     cx = 0.0
     for ch in s:
         gname = cmap.get(ord(ch))
