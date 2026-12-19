@@ -1,27 +1,57 @@
-# 💫 About Me:
-🚀  Full-stack MERN engineer who ships end-to-end — from polished React UIs to scalable Node.js/Express REST APIs on MongoDB<br>🧠  Strong CS foundation — Data Structures & Algorithms, OOP, and system-design thinking behind every build<br>📈  I build things people actually use — shipped products that onboarded 100+ users and automated real enterprise workflows<br>🤖  Fluent in AI-driven development — LLM integration (Google Gemini) and prompt engineering in production features<br>🛡️  Security-conscious by default — JWT/RBAC auth, OAuth, and hands-on ISO/IEC 27001 experience<br>🌱  Always leveling up — currently deep into System Design, advanced TypeScript, and DevOps (CI/CD, Docker)<br>💬  Ask me about React, Node.js, MongoDB, REST APIs, and turning ideas into deployed products<br>📫  Reach me at tripathiupmanyu.dev@gmail.com
+<div align="center">
 
+<a href="https://upmanyu-portfolio.vercel.app"><img src="./assets/header.svg" width="100%" alt="UPMANYU TRIPATHI, spelled out in contribution squares. whoami: software engineer, full-stack, appsec & grc, Kanpur"/></a>
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/sky_hunter0333) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/upmanyu-tripathi-dev) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tripathiupmanyu.dev@gmail.com) 
+<a href="https://upmanyu-portfolio.vercel.app"><img src="./assets/btn-portfolio.svg" height="40" alt="portfolio"/></a>&nbsp;
+<a href="https://www.linkedin.com/in/upmanyu-tripathi-dev/"><img src="./assets/btn-linkedin.svg" height="40" alt="linkedin"/></a>&nbsp;
+<a href="https://leetcode.com/u/Sky_Hunter/"><img src="./assets/btn-leetcode.svg" height="40" alt="leetcode"/></a>&nbsp;
+<a href="mailto:tripathiupmanyu.dev@gmail.com"><img src="./assets/btn-email.svg" height="40" alt="email"/></a>
 
-# 💻 Tech Stack:
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Skyhunter03&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Skyhunter03&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Skyhunter03&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+</div>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Skyhunter03&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+### `$ cat about.txt`
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
+```text
+software engineer who works across the stack, with a security habit.
+i ship products end to end: system design, apis, deployment, real users.
+six months in grc (iso 27001:2022, dpdp act, rbi it framework) taught me to
+design access control and audit trails in, not patch them on later.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Skyhunter03&limit=5&theme=dark&combine_all_yearly_contributions=true)
+open to sde / security engineering roles · b.tech cse '27 · kanpur, india
+```
 
----
-[![](https://komarev.com/ghpvc/?username=Skyhunter03&icon=0&color=0)](https://visitcount.itsvg.in)
+### `$ neofetch`
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<img src="./assets/neofetch.svg" width="100%" alt="neofetch: java, typescript, javascript, python; react, next.js, flutter; node.js, express, nestjs; postgresql, mongodb, redis, prisma; iso 27001:2022, dpdp act, rbi it framework; harvard cs50, az-900, sc-900"/>
+
+### `$ git log --graph --oneline`
+
+<img src="./assets/gitlog.svg" width="100%" alt="timeline: B.Tech CSE 2023, IGNITIA co-head, GRC analyst internship 2026, FunFibe release, Sentrix release, Investin release, FlowDesk in progress"/>
+
+### `$ ls ~/shipped`
+
+<table>
+<tr>
+<td width="50%"><a href="https://fun-fibe.vercel.app"><img src="./assets/card-funfibe.svg" width="100%" alt="FunFibe: listen and watch together, 115+ users"/></a></td>
+<td width="50%"><a href="https://sentrix-grc.vercel.app"><img src="./assets/card-sentrix.svg" width="100%" alt="Sentrix: AI-powered GRC and audit automation"/></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://investin-theta.vercel.app"><img src="./assets/card-investin.svg" width="100%" alt="Investin: personal finance platform for Indian investors"/></a></td>
+<td width="50%"><img src="./assets/card-flowdesk.svg" width="100%" alt="FlowDesk: real-time market data terminal, private beta"/></td>
+</tr>
+</table>
+
+### `$ ./stats --live`
+
+<img src="./assets/stats.svg" width="100%" alt="live contribution stats, updated by GitHub Actions"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Skyhunter03/Skyhunter03/output/snake-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/Skyhunter03/Skyhunter03/output/snake-light.svg" width="100%" alt="snake eating the contribution graph"/>
+</picture>
+
+<div align="center">
+
+<sub><code>$ exit</code> · every animation here is hand-written SVG, rebuilt by GitHub Actions. no third-party widgets.</sub>
+
+</div>
