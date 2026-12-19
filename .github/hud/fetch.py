@@ -2,6 +2,7 @@
 import datetime
 import json
 import os
+import time
 import urllib.request
 
 from stats import streaks
@@ -15,16 +16,24 @@ TOKEN = os.environ.get("GITHUB_TOKEN", "")
 d = json.load(open(PATH)) if os.path.exists(PATH) else {}
 
 
+def _open(req, tries=3):
+    """Retry transient network errors with a short backoff (1s, 2s)."""
+    for i in range(tries):
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                return json.load(r)
+        except Exception:
+            if i == tries - 1:
+                raise
+            time.sleep(2 ** i)
+
+
 def post(url, body, headers):
-    req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "User-Agent": "skyhunter-hud", **headers})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        return json.load(r)
+    return _open(urllib.request.Request(url, data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "User-Agent": "skyhunter-hud", **headers}))
 
 
 def get(url, headers=None):
-    req = urllib.request.Request(url, headers={"User-Agent": "skyhunter-hud", **(headers or {})})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        return json.load(r)
+    return _open(urllib.request.Request(url, headers={"User-Agent": "skyhunter-hud", **(headers or {})}))
 
 
 # --- LeetCode solved count ---
