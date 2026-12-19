@@ -17,6 +17,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install "fonttools>=4.50,<5"
+      - name: Unit tests
+        run: cd .github/hud && python -m unittest -v test_stats
       - name: Build every panel from sample data
         run: |
           export HUD_DATA=.github/hud/sample-data.json HUD_OUT="$RUNNER_TEMP/out"
