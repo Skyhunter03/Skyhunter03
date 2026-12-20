@@ -17,6 +17,8 @@ Software engineer who builds products end to end, from system design and APIs to
 
 <img src="https://raw.githubusercontent.com/Skyhunter03/Skyhunter03/hud-output/hud-radar.svg" width="100%" alt="Radar scope sweeping four contacts: FunFibe (music and watch-together app, live, 115+ users), Sentrix (AI GRC and audit automation, live), Investin (personal finance for Indian investors, live), FlowDesk (trading terminal for Indian markets, private beta)."/>
 
+**Live now:** [FunFibe](https://fun-fibe.vercel.app) · [Sentrix](https://sentrix-grc.vercel.app) · [Investin](https://investin-theta.vercel.app)
+
 <div align="center">
 <sub>open a mission briefing</sub><br/>
 <a href="https://github.com/Skyhunter03/Skyhunter03/blob/main/missions/funfibe.md"><img src="https://raw.githubusercontent.com/Skyhunter03/Skyhunter03/hud-output/hb-funfibe.svg" height="34" alt="FunFibe mission briefing"/></a>
