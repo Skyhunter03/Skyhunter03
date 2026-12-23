@@ -25,6 +25,11 @@ M = {
         cols=[("OBJECTIVE", ["Stocks, index and FII/DII views,", "scanners, order flow and", "signals on one screen."]),
               ("ARCHITECTURE", ["pnpm monorepo", "Next.js web app", "Feed worker on NATS + WebSockets", "Background workers", "PostgreSQL 16 via Prisma", "Live data shown only under", "a data licence"]),
               ("OUTCOME", ["In private beta.", "Access by invite while the", "live-data licence is", "finalised."])]),
+    "termviewer": dict(code="T05", name="TERMVIEWER", status="LIVE",
+        mission="Reads terms, privacy policies and contracts, and points out the risky clauses.",
+        cols=[("OBJECTIVE", ["Paste a link, PDF or text.", "Get a safety score out of 100", "with every risky clause quoted", "word for word."]),
+              ("ARCHITECTURE", ["React + Vite web app, Three.js", "Express API in TypeScript", "Drizzle ORM on Turso", "Groq API for the analysis", "Clerk sign-in · Upstash Redis", "Chrome extension for signup,", "checkout and terms pages"]),
+              ("OUTCOME", ["Personal data is masked before", "any text reaches the AI.", "Flags that don't match the", "document are dropped.", "Live: term-viewer.vercel.app"])]),
 }
 
 H = 560

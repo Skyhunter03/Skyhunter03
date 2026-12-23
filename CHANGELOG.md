@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-23
+- TermViewer added to the radar, live links and mission briefings
+
 ## 2026-12-20
 - Fighter-HUD profile: header with target lock, project radar, flight log, loadout
 - Live telemetry: GitHub Actions rebuilds every panel every 4 hours from LeetCode, the contribution calendar and the latest FunFibe release

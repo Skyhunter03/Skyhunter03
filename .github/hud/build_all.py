@@ -11,7 +11,7 @@ for name in ["build_hud_header", "build_hud_radar", "build_hud_terrain", "build_
 # Give every panel a <title> so screen readers announce it.
 TITLES = {
     "hud-header": "Heads-up display locking onto the name Upmanyu Tripathi",
-    "hud-radar": "Radar sweep over four shipped projects",
+    "hud-radar": "Radar sweep over five projects",
     "hud-terrain": "3D terrain of the last 12 months of contributions",
     "hud-flightlog": "Flight log of milestones from 2023 to now",
     "hud-loadout": "Tech stack mounted on six wing stations",

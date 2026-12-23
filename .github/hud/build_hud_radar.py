@@ -1,4 +1,4 @@
-"""Radar scope: sweep finds the four projects, readout panel cycles through them."""
+"""Radar scope: sweep finds the five projects, readout panel cycles through them."""
 import math
 from hud_common import *
 
@@ -20,7 +20,7 @@ o.append(frame_open(H))
 
 # title strip
 p, _ = P("TACTICAL // SHIPPED SYSTEMS", 60, 52, "mono-bold", 14, AMBER, tracking=3); o.append(p)
-p, _ = P("4 CONTACTS  ·  3 LIVE  ·  1 BETA", 1140, 52, "mono-med", 12, HUD_DIM, anchor="end", tracking=1.5); o.append(p)
+p, _ = P("5 CONTACTS  ·  4 LIVE  ·  1 BETA", 1140, 52, "mono-med", 12, HUD_DIM, anchor="end", tracking=1.5); o.append(p)
 o.append(f'<line x1="60" y1="66" x2="1140" y2="66" stroke="{HUD}" opacity=".2"/>')
 
 # scope
@@ -53,6 +53,7 @@ targets = [
     ("SENTRIX", 138, .52, "AI GRC + AUDIT AUTOMATION", "iso 27001 · dpdp · policy review in seconds", "LIVE", "policy reviews: hours → seconds", "Next.js · NestJS · Gemini · BullMQ"),
     ("INVESTIN", 226, .80, "PERSONAL FINANCE, INDIA", "cas import · real xirr · goal sips · tax harvest", "LIVE", "argon2id + 2fa, dpdp-aligned", "Next.js · PostgreSQL"),
     ("FLOWDESK", 312, .42, "REAL-TIME MARKET TERMINAL", "stocks · fii/dii · scanners · order flow", "BETA", "private beta", "Next.js · NATS · WebSockets"),
+    ("TERMVIEWER", 14, .36, "AI CONTRACT + POLICY ANALYZER", "terms · privacy policies · contracts · risk score", "LIVE", "aadhaar + pan masked before any ai", "React · Express · Groq · Three.js"),
 ]
 # blips flash when the beam passes
 for i, (nm, ang, rad, *_ ) in enumerate(targets):
@@ -66,7 +67,7 @@ for i, (nm, ang, rad, *_ ) in enumerate(targets):
     p, _ = P(f"T{i+1:02d}", bx + 10, by - 8, "mono-med", 10, col); o.append(f'<g opacity=".8">{p}</g>')
 
 # lock bracket that hops between targets, synced with the panel
-CYC = 14.0
+CYC = 17.5
 n = len(targets)
 seg = 1/n
 vals, keys = [], []

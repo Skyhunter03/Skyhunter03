@@ -14,7 +14,7 @@ def btn(fn, key, label, col=HUD):
          f'{br}<g transform="translate({x0},{BH/2+4.5})">{k}</g><g transform="translate({x0+kw+12},{BH/2+5.5})">{l}</g>'
          f'<g transform="translate({BW-28},{BH/2+5.5})">{a}<animate attributeName="opacity" values="1;.3;1" dur="1.4s" repeatCount="indefinite"/></g></svg>')
     open(OUT + f'/hb-{fn}.svg', 'w').write(s)
-btn("funfibe", "T01", "FUNFIBE"); btn("sentrix", "T02", "SENTRIX"); btn("investin", "T03", "INVESTIN"); btn("flowdesk", "T04", "FLOWDESK", AMBER)
+btn("funfibe", "T01", "FUNFIBE"); btn("sentrix", "T02", "SENTRIX"); btn("investin", "T03", "INVESTIN"); btn("flowdesk", "T04", "FLOWDESK", AMBER); btn("termviewer", "T05", "TERMVIEWER")
 btn("portfolio", "WEB", "PORTFOLIO"); btn("linkedin", "NET", "LINKEDIN"); btn("leetcode", "DSA", "LEETCODE"); btn("email", "COM", "EMAIL")
 print("ok")
 btn("open-live", "GO", "OPEN LIVE"); btn("back", "RTB", "BACK TO PROFILE")

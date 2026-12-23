@@ -15,9 +15,9 @@ Software engineer who builds products end to end, from system design and APIs to
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/Skyhunter03/Skyhunter03/hud-output/hud-radar.svg" width="100%" alt="Radar scope sweeping four contacts: FunFibe (music and watch-together app, live, 115+ users), Sentrix (AI GRC and audit automation, live), Investin (personal finance for Indian investors, live), FlowDesk (trading terminal for Indian markets, private beta)."/>
+<img src="https://raw.githubusercontent.com/Skyhunter03/Skyhunter03/hud-output/hud-radar.svg" width="100%" alt="Radar scope sweeping five contacts: FunFibe (music and watch-together app, live, 115+ users), Sentrix (AI GRC and audit automation, live), Investin (personal finance for Indian investors, live), FlowDesk (real-time market data terminal for Indian markets, private beta), TermViewer (AI contract and privacy policy analyzer, live)."/>
 
-**Live now:** [FunFibe](https://fun-fibe.vercel.app) · [Sentrix](https://sentrix-grc.vercel.app) · [Investin](https://investin-theta.vercel.app)
+**Live now:** [FunFibe](https://fun-fibe.vercel.app) · [Sentrix](https://sentrix-grc.vercel.app) · [Investin](https://investin-theta.vercel.app) · [TermViewer](https://term-viewer.vercel.app)
 
 <div align="center">
 <sub>open a mission briefing</sub><br/>
@@ -25,6 +25,7 @@ Software engineer who builds products end to end, from system design and APIs to
 <a href="https://github.com/Skyhunter03/Skyhunter03/blob/main/missions/sentrix.md"><img src="https://raw.githubusercontent.com/Skyhunter03/Skyhunter03/hud-output/hb-sentrix.svg" height="34" alt="Sentrix mission briefing"/></a>
 <a href="https://github.com/Skyhunter03/Skyhunter03/blob/main/missions/investin.md"><img src="https://raw.githubusercontent.com/Skyhunter03/Skyhunter03/hud-output/hb-investin.svg" height="34" alt="Investin mission briefing"/></a>
 <a href="https://github.com/Skyhunter03/Skyhunter03/blob/main/missions/flowdesk.md"><img src="https://raw.githubusercontent.com/Skyhunter03/Skyhunter03/hud-output/hb-flowdesk.svg" height="34" alt="FlowDesk mission briefing"/></a>
+<a href="https://github.com/Skyhunter03/Skyhunter03/blob/main/missions/termviewer.md"><img src="https://raw.githubusercontent.com/Skyhunter03/Skyhunter03/hud-output/hb-termviewer.svg" height="34" alt="TermViewer mission briefing"/></a>
 </div>
 
 <br/>
